@@ -13,24 +13,14 @@
   <a href="mailto:junjeon@edu.hanbat.ac.kr"><img alt="junjeon@edu.hanbat.ac.kr" src="https://img.shields.io/badge/junjeon%40edu.hanbat.ac.kr-63758A?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Im0yMiA3LTguOTkxIDUuNzI3YTIgMiAwIDAgMS0yLjAwOSAwTDIgNyIgLz4gPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIgLz4gPC9zdmc%2B"></a>
 </p>
 
-I work on **feed-forward 3D/4D scene reconstruction**, with a focus on **dynamic Gaussian
-representations**, **motion modeling**, and **efficient neural rendering**. My current research
-investigates online dynamic scene reconstruction from monocular RGB video through persistent
-4D Gaussian correction.
+My research interests include **feed-forward 3D/4D scene reconstruction**, **dynamic Gaussian
+representations**, **motion modeling**, and **efficient neural rendering**.
 
-Computer Engineering undergraduate at **Hanbat National University** and undergraduate researcher
+Computer Engineering undergraduate at **Hanbat National University**. Former **Research Intern**
 at **Visual Intelligence Lab (VILAB), Yonsei University**, advised by **Prof. Youngjung Uh**
-(Sep. 2026 – Present). Previously at **UNIST Vision & Learning Lab** (3D hand pose and reconstruction)
-and **AiRLab** (computer vision, image classification, and semantic segmentation).
-
----
-
-## Currently
-
-| TRACK | STATE |
-| :--- | :--- |
-| **Online Dynamic Scene Reconstruction via Persistent 4D Gaussian Correction** — refining persistent query and Gaussian representations with sequential monocular RGB observations | Ongoing research · Sep. 2026 – Present |
-| **On-Device Human Pose Estimation for Real-Time Exercise Posture Assessment** — leading the AI pipeline; exercise-specific feedback from pose keypoints and joint-angle features | Capstone · Mar. 2026 – Present |
+(Sep. 2026 – Dec. 2026), and **UNIST Vision & Learning Lab (UVLL)**, advised by
+**Prof. Seungryul Baek** (Mar. 2026 – Jun. 2026). Previously an undergraduate researcher at
+**AiRLab** (computer vision, image classification, and semantic segmentation).
 
 ---
 
@@ -47,9 +37,9 @@ and **AiRLab** (computer vision, image classification, and semantic segmentation
 
 | Lab | Focus | Period |
 | :--- | :--- | :--- |
-| **Visual Intelligence Lab (VILAB), Yonsei University** <br><sub>Advisor: Prof. Youngjung Uh</sub> | Feed-forward 3D/4D scene reconstruction | Sep. 2026 – Present |
-| **UNIST Vision & Learning Lab (UVLL)** <br><sub>Advisor: Prof. Seungryul Baek</sub> | 3D hand pose estimation and 3D hand reconstruction | Mar. 2026 – Jun. 2026 |
-| **Artificial Intelligence and Robotics Laboratory (AiRLab), Hanbat National University** <br><sub>Advisor: Prof. Dong-Geol Choi</sub> | Computer vision, image classification, semantic segmentation | Jun. 2025 – Mar. 2026 |
+| **Visual Intelligence Lab (VILAB), Yonsei University** <br><sub>Research Intern · Advisor: Prof. Youngjung Uh</sub> | Feed-forward 3D/4D scene reconstruction | Sep. 2026 – Dec. 2026 |
+| **UNIST Vision & Learning Lab (UVLL)** <br><sub>Research Intern · Advisor: Prof. Seungryul Baek</sub> | 3D hand pose estimation and 3D hand reconstruction | Mar. 2026 – Jun. 2026 |
+| **Artificial Intelligence and Robotics Laboratory (AiRLab), Hanbat National University** <br><sub>Undergraduate Researcher · Advisor: Prof. Dong-Geol Choi</sub> | Computer vision, image classification, semantic segmentation | Jun. 2025 – Mar. 2026 |
 
 ---
 
@@ -57,7 +47,8 @@ and **AiRLab** (computer vision, image classification, and semantic segmentation
 
 | Project | What it is |
 | :--- | :--- |
-| **Exercise3D Multi-View Dataset Pipeline** <br><sub>Aug. 2026 – Sep. 2026</sub> | Completed a triple-camera exercise-video pipeline for camera poses, 3D joints, and parametric body fits using audio/PTS synchronization, fixed-camera bundle adjustment, and multi-view triangulation. **26 sequences / 78 videos / 65,595 frames**, with per-frame quality validation |
+| **On-Device Human Pose Estimation for Real-Time Exercise Posture Assessment** <br><sub>Mar. 2026 – Dec. 2026 · Completed capstone</sub> | Led the AI pipeline of a mobile exercise coaching system based on on-device human pose estimation. Developed exercise-specific posture assessment using pose keypoints, joint angles, and model-based feedback |
+| **Exercise3D Multi-View Dataset Pipeline** <br><sub>Aug. 2026 – Sep. 2026</sub> | Built an end-to-end pipeline from synchronized triple-camera video to camera poses, 3D joints, and body fits. Completed **26 sequences / 78 videos / 65,595 frames**, with per-frame quality validation |
 | [**satellite-building-segmentation**](https://github.com/06-month/satellite-building-segmentation) <br><sub>Jan. 2026 – Feb. 2026</sub> | Building-region semantic segmentation from satellite imagery; AiRLab coding seminar |
 | [**CLIP2FL_BKD**](https://github.com/06-month/CLIP2FL_BKD) <br><sub>Oct. 2025 – Dec. 2025</sub> | Balanced knowledge distillation on top of CLIP2FL for long-tail federated learning. Resulted in a KICS Winter Conference 2026 publication |
 | [**Satellite-Cloud-Semantic-Segmentation**](https://github.com/06-month/Satellite-Cloud-Semantic-Segmentation) <br><sub>Nov. 2025 – Dec. 2025</sub> | Three-class cloud segmentation from satellite imagery — thick cloud, thin cloud, cloud shadow |
